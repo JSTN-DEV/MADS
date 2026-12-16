@@ -1,0 +1,5 @@
+---
+name: mads-legal
+description: MADS workflow to legal a mobile app project. Use when the owner requests this workflow.
+---
+Read `.cursor/skills/mads/SKILL.md` and follow all binding MADS rules. Read studio/legal.md; use actual specialist calls, country/market applicability, current official sources, draft obligations and qualified counsel needs.

@@ -1,0 +1,23 @@
+name: Bug report
+description: Report reproducible failures in MADS.
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Include the exact command, expected result and actual result. Remove credentials and private project information.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, Cursor version, MADS version.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized evidence
+      description: Relevant logs or error output. Do not upload private screenshots or secrets.

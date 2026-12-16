@@ -1,0 +1,24 @@
+{
+  "reference_id": "",
+  "inspected": false,
+  "observations": {
+    "canvas": null,
+    "layout": null,
+    "hierarchy": null,
+    "typography": null,
+    "colors": null,
+    "spacing": null,
+    "components": null,
+    "assets": null,
+    "states": null
+  },
+  "inferred_behavior": [],
+  "unknowns": [],
+  "required_anchors": [],
+  "flexible_elements": [],
+  "screens": [],
+  "assigned_employees": [],
+  "rights": null,
+  "owner_decision": null,
+  "comparison_evidence": []
+}

@@ -1,0 +1,30 @@
+{
+  "product": [
+    "product-manager"
+  ],
+  "design-plan": [
+    "creative-director"
+  ],
+  "architecture": [
+    "cto"
+  ],
+  "quality": [
+    "qa-director"
+  ],
+  "design": [
+    "design-auditor"
+  ],
+  "security": [
+    "security-engineer",
+    "security-tester"
+  ],
+  "legal": [
+    "legal-director"
+  ],
+  "store": [
+    "store-policy-specialist"
+  ],
+  "operations": [
+    "release-manager"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "task_id": "",
+  "employee": "",
+  "status": "completed|blocked|needs_revision",
+  "observations": [],
+  "assumptions": [],
+  "artifacts": [],
+  "commands": [],
+  "evidence": [],
+  "risks": [],
+  "requests": [],
+  "dissent": [],
+  "limitations": [],
+  "next_action": ""
+}

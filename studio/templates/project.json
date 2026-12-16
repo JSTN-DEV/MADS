@@ -1,0 +1,51 @@
+{
+  "project_name": null,
+  "owner_language": null,
+  "business": {
+    "purpose": null,
+    "operator_country": null,
+    "operator_region": null,
+    "legal_entity": null,
+    "target_markets": [],
+    "audience": null,
+    "minors": null,
+    "b2b_b2c": null,
+    "monetization": null,
+    "regulated_features": [],
+    "ugc": null
+  },
+  "product": {
+    "vision": null,
+    "platforms": [],
+    "distribution": [],
+    "locales": [],
+    "features": [],
+    "non_goals": [],
+    "accessibility_targets": [],
+    "reference_policy": "owner-first"
+  },
+  "technology": {
+    "stack": null,
+    "backend": null,
+    "auth": null,
+    "data_categories": [],
+    "processors": [],
+    "hosting_regions": [],
+    "retention": null,
+    "tracking": null,
+    "ai_features": null,
+    "offline": null
+  },
+  "studio": {
+    "mode": "full",
+    "max_parallel": 3,
+    "max_revision_cycles": 2,
+    "budget": null,
+    "allow_external_research": null,
+    "allow_paid_services": false,
+    "allow_production": false,
+    "allow_publish": false
+  },
+  "open_questions": [],
+  "decisions": []
+}

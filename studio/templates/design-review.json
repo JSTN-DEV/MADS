@@ -1,0 +1,21 @@
+{
+  "candidate_revision": "",
+  "reviewer": "design-auditor",
+  "reference_ids": [],
+  "screenshots": [],
+  "device_os_build": "",
+  "criteria": {
+    "identity": 20,
+    "hierarchy": 15,
+    "system": 15,
+    "flows": 15,
+    "motion": 10,
+    "typography": 10,
+    "accessibility": 10,
+    "polish": 5
+  },
+  "critical_or_major_defects": [],
+  "deviations": [],
+  "notes": [],
+  "status": "blocked"
+}

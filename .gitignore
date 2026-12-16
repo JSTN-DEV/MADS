@@ -1,0 +1,6 @@
+# Project-private state and evidence; never publish user references by default
+.mads/
+__pycache__/
+*.pyc
+.env
+.env.*
